@@ -51,10 +51,10 @@ $x^5$ is widely considered optimal for multiplicative complexity because it can 
 only 3 gates with quadratic constraints, and still achieves strong nonlinearity and extensive
 diffusion.
 
-[poseidon]: https://www.poseidon-hash.info/
-
 ## Implementation
 
-The implementation is based on the interface from the
-[`starkom-ff`](https://crates.io/crates/starkom-ff) crate and uses Montgomery form with four 64-bit
-limbs.
+The implementation is based on the interface from the [`starkom-ff`][ff] crate and uses Montgomery
+form with four 64-bit limbs.
+
+[ff]: https://crates.io/crates/starkom-ff
+[poseidon]: https://www.poseidon-hash.info/

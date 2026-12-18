@@ -1,6 +1,6 @@
 [package]
 name = "starkom-bluesky"
-version = "4.0.1"
+version = "4.0.2"
 description = "The BlueSky scalar field used in Starkom."
 license = "Apache-2.0"
 repository = "https://github.com/libernet-xyz/bluesky.git"
@@ -14,9 +14,9 @@ all-features = true
 crate-type = ["rlib", "cdylib"]
 
 [dependencies]
-anyhow = "1.0.104"
-starkom-ff = "5.0.2"
-getrandom = { version = "0.4.3", features = ["wasm_js"] }
+anyhow = "1.0.105"
+starkom-ff = "5.0.4"
+getrandom = { version = "0.4.4", features = ["wasm_js"] }
 getrandom_old = { package = "getrandom", version = "0.2.17", features = ["js"] }
 primitive-types = "0.14.0"
 rand_core = "^0.10.1"
